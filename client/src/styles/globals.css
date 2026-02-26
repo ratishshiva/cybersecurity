@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+:root {
+  --bg-primary: #020617;
+  --bg-card: #0f172a;
+  --border: #1e293b;
+  --text-muted: #94a3b8;
+  --accent: #2563eb;
+}
+
+
+body {
+  @apply bg-slate-950 text-white antialiased;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #020617;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 6px;
+}
+
+
+.card {
+  @apply bg-slate-900 border border-slate-800 rounded-xl shadow-sm;
+}
+
+
+.risk-low {
+  @apply bg-emerald-600/20 text-emerald-400;
+}
+
+.risk-medium {
+  @apply bg-yellow-600/20 text-yellow-400;
+}
+
+.risk-high {
+  @apply bg-red-600/20 text-red-400;
+}
+
+
+.status-open {
+  @apply bg-blue-600/20 text-blue-400;
+}
+
+.status-investigating {
+  @apply bg-yellow-600/20 text-yellow-400;
+}
+
+.status-resolved {
+  @apply bg-emerald-600/20 text-emerald-400;
+}
